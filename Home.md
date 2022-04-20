@@ -1,0 +1,1 @@
+![alt text](https://github.com/maiamona/previs-o-tempo/blob/master/img/tempo2.PNG?raw=true)
